@@ -24,7 +24,7 @@ numbers of the main analysis are unchanged.**
 | `04c_thesis_figures_study1.ipynb` | Draws the two Study 1 figures and prints the counting rule behind them | Figures 2 and 3, Table A4 |
 | `06_study2_run5.ipynb` | Study 2, main analysis: substitution, content gate, Arm 1 ranking, the two tests fixed in advance and every table the thesis reports | Chapter 5, Tables 2, 3, A4, C1, C2, C3, E3 and E4 |
 | `06a_arm2_embeddings_kaggle.ipynb` | Arm 2: embeddings of the search encoder, on a Kaggle GPU | Table D1 |
-| `06b_study2_supplements.ipynb` | Supplements: the conditional tests on Arm 2 and Arm 3, the gate diagnosis, the figures of Study 2 and the appendix sections | Figures 1, 4, 5, 6, E1 and E2, Tables A1, A2, A3, C2, C4, D1 and E3 to E8 |
+| `06b_study2_supplements.ipynb` | Supplements: the conditional tests on Arm 2 and Arm 3, the gate diagnosis, the figures of Study 2 and the appendix sections | Figures 1, 4, 5, 6, E1 and E2, Tables A1, A2, A3, A4, C2, C4, D1 and E3 to E8 |
 | `07_study2_llm_screening.ipynb` | Arm 3: analysis of the language-model ratings, with the validity and repeatability checks | Chapter 5, Table D1 |
 | `07a_llm_scoring_kaggle.ipynb` | Arm 3: the rating run itself, on a Kaggle GPU | Table D1 |
 

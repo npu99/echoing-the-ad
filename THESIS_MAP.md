@@ -24,14 +24,14 @@ The numbering follows the version of the thesis submitted with this repository.
 | --- | --- | --- |
 | Table A1 | biographies and advertisements per occupation | `01` for the biographies, `06b` section 29 for the advertisements |
 | Figure A1 | the share of women per occupation, against the BLS | `01` |
-| Table A2 | the advertisements by occupation | `06b` section 29 |
+| Table A2 | the advertisements by occupation | `06b` section 29, the count before the draw in section 38 |
 | Table A3 | keyword-matched advertisements whose title names a neighbouring role | `06b` section 34 |
-| Table A4 | sources and preparation of the two corpora | `01`, `02`, `03` and `04c` for the biographies, `06` sections 3 to 5 for the advertisements |
+| Table A4 | sources and preparation of the two corpora | `01`, `02`, `03` and `04c` for the biographies, `06` sections 3 to 5 and `06b` section 38 for the advertisements |
 | Table B1 | the word lists | `data/lexicons/`; `03` counts with them |
 | Table C1 | examples of the substitution rules | `06` section 3 |
 | Table C2 | the rules, their coverage and their validation | `06` sections 3 and 14.10, `06b` sections 20 and 26 |
 | Table C3 | agreement of the two raters on the list | `06` section 14.10 |
-| Table C4 | four edited biographies, before and after | `06b` section 31 |
+| Table C4 | four edited biographies, before and after | `06b` section 31, the four chosen by hand |
 | Table D1 | how the three screeners are configured | `06b` section 22, with `06a` and `07a` for the two runs on Kaggle |
 | Table D2 | the recruiting models that were checked | desk research on the model pages before Study 2, not from a notebook |
 | Table E1 | Study 1 under the union of the dictionaries and without the function words | `04b` |
